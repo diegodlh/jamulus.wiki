@@ -1,5 +1,7 @@
 [Home](Home) \> [Using Jamulus](Getting-Started) \> Troubleshooting FAQ
 
+([es](Client-Troubleshooting-es))
+
 _We are currently compiling a list of common problems and solutions._
 
 ### Don’t hear any sound/Others don’t hear you?
