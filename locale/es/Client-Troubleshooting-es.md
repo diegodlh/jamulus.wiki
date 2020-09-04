@@ -5,4 +5,4 @@
 ([en](Client-Troubleshooting))
 
 
-_Pulsa **Editar** para contribuir con una traducción de esta página._
+_Pulsa **Editar** para contribuir con una traducción de esta página!_
