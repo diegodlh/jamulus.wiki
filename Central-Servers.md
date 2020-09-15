@@ -1,6 +1,6 @@
 [Home](Home) \> [Running a Server](Running-a-Server) \> Public Server Registration
 
-As of May 2020, in order to minimise the problem of exceeding the server limit, we have created genre-based Central Servers (each with a current limit of 150 servers). 
+As of May 2020, in order to minimise the problem of exceeding the server limit, we have created genre-based Central Servers (each with a current limit of 150 servers). Server operators can choose a musical genre under which to list their server, with each genre handled by a separate Central Server.
 
 When you start a public server, you will see a message saying whether your server has been successfully listed or not. If you leave your server running, it will re-try its attempts to register until a free slot becomes available.  
 
